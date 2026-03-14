@@ -1,0 +1,5 @@
+unzip market-sentinel.zip
+   cd market-sentinel
+   git init && git add . && git commit -m "init"
+   git remote add origin https://github.com/YOUR_USERNAME/market-sentinel.git
+   git push -u origin main
